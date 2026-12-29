@@ -1,4 +1,4 @@
-// Shared by the four review pages
+// Shared by the product, review and admin dashboard pages
 
 // Calls the API with the login token and returns the JSON reply
 async function apiRequest(url, method = "GET", body) {
